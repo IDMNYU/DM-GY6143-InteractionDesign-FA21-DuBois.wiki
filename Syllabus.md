@@ -72,35 +72,35 @@ If you are student with a disability who is requesting accommodations, please co
 
 This schedule is subject to change depending on the interests and pace of the class, etc.  In addition, a guest speaker or two will come in and talk about their work to the class; which specific class they appear on depends on their scheduling and availability.
 
-**Week 1 (9/10):** Introduction to the class.  Introduction to the subject.  Intro to Max/MSP.  HW: Watch _Objectified_ (https://www.youtube.com/watch?v=HXSS6IyDQpU).  
+**Week 1 (9/7):** Introduction to the class.  Introduction to the subject.  Intro to Max/MSP.  HW: Watch _Objectified_ (https://www.youtube.com/watch?v=HXSS6IyDQpU).  
 
-**Week 2 (9/17):**  Go through usability reviews.  Ontology of Human-Computer interfaces and basic interaction language.  HW: Read Norman chapter 1-3, Moggridge chapter 1.  Look around usability.gov (https://www.usability.gov/what-and-why/interaction-design.html) and, based on what you find there, do a simple usability review... find an example in your world of a good and a bad interface and tell me what you think.  Make a blog/GitHub/something so I can see your work.  Steve McIntosh from BAM visits the class.
+**Week 2 (9/14):**  Go through usability reviews.  Ontology of Human-Computer interfaces and basic interaction language.  HW: Read Norman chapter 1-3, Moggridge chapter 1.  Look around usability.gov (https://www.usability.gov/what-and-why/interaction-design.html) and, based on what you find there, do a simple usability review... find an example in your world of a good and a bad interface and tell me what you think.  Make a blog/GitHub/something so I can see your work.  Steve McIntosh from BAM visits the class.
 
-**Week 3 (9/24):**  Look at usability reviews.  Assign Lidwell/Holden/Butler presentations (1 week).
+**Week 3 (9/21):**  Look at usability reviews.  Assign Lidwell/Holden/Butler presentations (1 week).
 
-**Week 4 (10/1):** Review Lidwell presentations.  Discuss Norman and Moggridge and talk about the cognition of IxD.  Talk about mapping, filters, and feedback.  HW: Read Norman chapter 4-5.  Do prototype #1.
+**Week 4 (9/28):** Review Lidwell presentations.  Discuss Norman and Moggridge and talk about the cognition of IxD.  Talk about mapping, filters, and feedback.  HW: Read Norman chapter 4-5.  Do prototype #1.
 
-**Week 5 (10/15):** Review prototypes.  Constraints, errors, and the signal to noise ratio.  HW: Read Moggridge 2-3.  Do prototype #2.
+**Week 5 (10/5):** Review prototypes.  Constraints, errors, and the signal to noise ratio.  HW: Read Moggridge 2-3.  Do prototype #2.
 
-**Week 6 (10/22):** Review prototypes.  Metaphors and conceptual models.  HW: Read Moggridge 4-6.  Do prototype #3 (story).
+**Week 6 (10/19):** Review prototypes.  Metaphors and conceptual models.  HW: Read Moggridge 4-6.  Do prototype #3 (story).
 
-**Week 7 (10/29):** Review story prototypes. Emotion, affect, and design rationales.  HW: Midterm prototypes.
+**Week 7 (10/26):** Review story prototypes. Emotion, affect, and design rationales.  HW: Midterm prototypes.
 
-**Week 8 (11/5):** Midterm presentations.  HW: CHI reviews (2 weeks).
+**Week 8 (11/2):** Midterm presentations.  HW: CHI reviews (2 weeks).
 
-**Week 9 (11/12):** Auditory, motor, and tactile processing.  Do prototype #4 (gesture - 2 weeks).
+**Week 9 (11/9):** Auditory, motor, and tactile processing.  Do prototype #4 (gesture - 2 weeks).
 
-**Week 10 (11/19):** Present CHI reviews.  Machine learning, computer vision, and gesture.  HW: Read Kelly, Winner, Crawford.  Critical design review (2 weeks).
+**Week 10 (11/16):** Present CHI reviews.  Machine learning, computer vision, and gesture.  HW: Read Kelly, Winner, Crawford.  Critical design review (2 weeks).
 
-**Week 11 (11/26):** Present gesture prototypes.  Critical design 1.  Computer vision.  HW: Read Brightman.
+**Week 11 (11/23):** Present gesture prototypes.  Critical design 1.  Computer vision.  HW: Read Brightman.
 
-**Week 12 (12/3):** Present CD reviews.  Critical design 2.  Universal design.  Guest speaker.
+**Week 12 (11/30):** Present CD reviews.  Critical design 2.  Universal design.  Guest speaker.
 
-**Week 13 (12/10):** Collaborative systems.
+**Week 13 (12/7):** Collaborative systems.
 
-**Week 14 (12/11):** Debugging day.
+**Week 14 (12/14):** Debugging day.
 
-**Final (12/17):** Final Project Presentations.
+**Final (12/21):** Final Project Presentations.
 
 Enjoy the class!
 
