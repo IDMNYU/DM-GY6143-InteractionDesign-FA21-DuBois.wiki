@@ -4,7 +4,7 @@ Take a look at the [[Syllabus]].
 
 _Assignments_:
 
-coming soon...
+[[Assignment 1]] (Due 9/21)
 
 _Software resources_:
 
